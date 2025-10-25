@@ -1,0 +1,27 @@
+[
+  {
+    "item_id": 1,
+    "name": "Wireless Mouse",
+    "price": 799
+  },
+  {
+    "item_id": 2,
+    "name": "Mechanical Keyboard",
+    "price": 2999
+  },
+  {
+    "item_id": 3,
+    "name": "USB-C Charger",
+    "price": 1199
+  },
+  {
+    "item_id": 4,
+    "name": "Bluetooth Headphones",
+    "price": 2499
+  },
+  {
+    "item_id": 5,
+    "name": "Portable SSD 1TB",
+    "price": 6999
+  }
+]
